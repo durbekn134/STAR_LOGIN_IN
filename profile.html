@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Profilim</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+</div>
+
+<div class="profile-wrapper">
+
+    <div class="topbar">
+        <div class="logo-icon">⚡</div>
+        <button class="btn-logout" onclick="logout()">🚪 Chiqish</button>
+    </div>
+
+    <div class="profile-card">
+
+        <div class="profile-header">
+            <div class="avatar" id="avatarEmoji">👤</div>
+            <div>
+                <div class="profile-name" id="profileName">—</div>
+                <span class="profile-role" id="profileRole">Foydalanuvchi</span>
+            </div>
+        </div>
+
+        <div class="info-grid" id="infoGrid"></div>
+
+    </div>
+</div>
+
+<script src="profile.js"></script>
+</body>
+</html>
